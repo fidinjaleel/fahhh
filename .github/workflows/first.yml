@@ -1,0 +1,22 @@
+name: My Github Actions workflow
+
+
+on:
+  push:
+
+jobs:
+  info-jobs:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Welcome Message
+        run: echo "Welcome to Github Actions"
+
+      - name: Workflow Message
+        run: echo "This is my first workflow"
+
+      - name: Learning CI with github Actions
+        run: echo "Learning CI with github Actions"
+        
+
+
+    
